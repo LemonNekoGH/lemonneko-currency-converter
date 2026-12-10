@@ -1,4 +1,8 @@
 # @lemonneko/currency-converter
+
+> [!WARNING]
+> This project has been archived since 2026-12-10. Try [dinero.js](https://github.com/dinerojs/dinero.js) (or [cashify](https://github.com/xxczaki/cashify)) with [fawazahmed0/exchange-api](https://github.com/fawazahmed0/exchange-api) instead!
+
 A simple api to convert source currency to target currency.
 
 Exchange rate data is from: [prebid](https://github.com/prebid/currency-file)
